@@ -7,6 +7,9 @@ This project presents an end-to-end **Credit Risk Analysis** using **Python, SQL
 The objective is to analyze borrower profiles, loan characteristics, default behavior and major factors contributing to credit risk. The analysis helps identify high-risk borrowers, loan categories and patterns associated with loan defaults.
 
 ---
+<img width="1516" height="802" alt="Screenshot 2026-12-12 200316" src="https://github.com/user-attachments/assets/d85bf85a-7862-455f-ad5b-c5420f4d7cff" />
+<img width="1425" height="855" alt="Screenshot 2026-12-12 195332" src="https://github.com/user-attachments/assets/99f469e6-e3b8-4441-b54c-1bded7e2e9fe" />
+
 
 ## 🎯 Project Objectives
 
